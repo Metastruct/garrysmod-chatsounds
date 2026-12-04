@@ -3,6 +3,8 @@ L["adrien brody"]={{path="chatsounds/autoadd/misc/adrien brody/adrien brody1.ogg
 L["all"]={{path="chatsounds/autoadd/misc/all.ogg",length=0.197}}
 L["alright it seems like someone is about to get banned"]={{path="chatsounds/autoadd/misc/alright it seems like someone is about to get banned.ogg",length=5.004}}
 L["amnesiaevent"]={{path="chatsounds/autoadd/misc/amnesiaevent.ogg",length=3.825}}
+L["and with gods blessing"]={{path="chatsounds/autoadd/misc/and with gods blessing.ogg",length=1.940}}
+L["and with gods consent"]={{path="chatsounds/autoadd/misc/and with gods consent.ogg",length=2.525}}
 L["aol input"]={{path="chatsounds/autoadd/misc/aol input.ogg",length=0.825}}
 L["aol mail"]={{path="chatsounds/autoadd/misc/aol mail.ogg",length=0.877}}
 L["aol output"]={{path="chatsounds/autoadd/misc/aol output.ogg",length=0.912}}
@@ -114,7 +116,9 @@ L["super idol"]={{path="chatsounds/autoadd/misc/super idol/1.ogg",length=14.856}
 L["that"]={{path="chatsounds/autoadd/misc/that.ogg",length=0.157}}
 L["that is the question"]={{path="chatsounds/autoadd/misc/that is the question.ogg",length=1.064}}
 L["the"]={{path="chatsounds/autoadd/misc/the.ogg",length=0.091},{path="chatsounds/autoadd/misc/the/1.ogg",length=0.091},{path="chatsounds/autoadd/misc/the/2.ogg",length=0.141}}
+L["the meat and feathers flourished by the grace of god"]={{path="chatsounds/autoadd/misc/the meat and feathers flourished by the grace of god.ogg",length=3.585}}
 L["the2"]={{path="chatsounds/autoadd/misc/the2.ogg",length=0.166}}
+L["this kitchen saw a chicken by gods will"]={{path="chatsounds/autoadd/misc/this kitchen saw a chicken by gods will.ogg",length=4.950}}
 L["this was a qdance event"]={{path="chatsounds/autoadd/misc/this was a qdance event.ogg",length=3.026}}
 L["thud"]={{path="chatsounds/autoadd/misc/thud.ogg",length=12.775}}
 L["too bad so sad"]={{path="chatsounds/autoadd/misc/too bad so sad.ogg",length=3.221}}
