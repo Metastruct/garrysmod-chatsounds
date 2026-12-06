@@ -33,6 +33,7 @@ L["dethbleep"]={{path="chatsounds/autoadd/misc/dethbleep.ogg",length=0.608}}
 L["dialup"]={{path="chatsounds/autoadd/misc/dialup/marker1.ogg",length=3.294},{path="chatsounds/autoadd/misc/dialup/marker2.ogg",length=1.559},{path="chatsounds/autoadd/misc/dialup/marker3.ogg",length=2.149},{path="chatsounds/autoadd/misc/dialup/marker4.ogg",length=2.994}}
 L["dialup1"]={{path="chatsounds/autoadd/misc/dialup1.ogg",length=25.629}}
 L["die waffen legt an"]={{path="chatsounds/autoadd/misc/die waffen legt an.ogg",length=3.370}}
+L["do you wear wigs"]={{path="chatsounds/autoadd/misc/do you wear wigs.ogg",length=1.543}}
 L["doom1"]={{path="chatsounds/autoadd/misc/doom1.ogg",length=16.378}}
 L["doom2"]={{path="chatsounds/autoadd/misc/doom2.ogg",length=18.695}}
 L["e"]={{path="chatsounds/autoadd/misc/e.ogg",length=1.302}}
@@ -40,6 +41,7 @@ L["ea sucks big cock"]={{path="chatsounds/autoadd/misc/die waffen legt an.ogg",l
 L["ebola"]={{path="chatsounds/autoadd/misc/ebola/ebola 1.ogg",length=0.409},{path="chatsounds/autoadd/misc/ebola/ebola 2.ogg",length=0.708},{path="chatsounds/autoadd/misc/ebola/ebola 3.ogg",length=0.618},{path="chatsounds/autoadd/misc/ebola/ebola 4.ogg",length=1.036}}
 L["ebooooola"]={{path="chatsounds/autoadd/misc/ebooooola.ogg",length=1.569}}
 L["eeeyyy ebola"]={{path="chatsounds/autoadd/misc/eeeyyy ebola.ogg",length=1.397}}
+L["elijah wood laugh"]={{path="chatsounds/autoadd/misc/elijah wood laugh.ogg",length=1.790}}
 L["elmos world"]={{path="chatsounds/autoadd/misc/elmos world.ogg",length=30.865}}
 L["facebook"]={{path="chatsounds/autoadd/misc/facebook.ogg",length=0.952}}
 L["fine"]={{path="chatsounds/autoadd/misc/fine.ogg",length=0.662}}
@@ -47,6 +49,7 @@ L["finished"]={{path="chatsounds/autoadd/misc/finished.ogg",length=0.486}}
 L["go crazy"]={{path="chatsounds/autoadd/misc/go crazy.ogg",length=0.606}}
 L["go stupid"]={{path="chatsounds/autoadd/misc/go stupid.ogg",length=0.692}}
 L["grants"]={{path="chatsounds/autoadd/misc/grants.ogg",length=0.366}}
+L["have you worn wigs"]={{path="chatsounds/autoadd/misc/have you worn wigs.ogg",length=1.379}}
 L["hi im paul"]={{path="chatsounds/autoadd/misc/hi im paul.ogg",length=3.065}}
 L["holy god what are you showing me"]={{path="chatsounds/autoadd/misc/holy god what are you showing me.ogg",length=3.262}}
 L["hooolyyy jeeesuuus"]={{path="chatsounds/autoadd/misc/hooolyyy jeeesuuus.ogg",length=6.873}}
@@ -71,6 +74,7 @@ L["littlegirls"]={{path="chatsounds/autoadd/misc/littlegirls.ogg",length=4.965}}
 L["loud nigra"]={{path="chatsounds/autoadd/misc/loud nigra.ogg",length=13.858}}
 L["lul"]={{path="chatsounds/autoadd/misc/lul.ogg",length=0.358}}
 L["mama"]={{path="chatsounds/autoadd/misc/mama.ogg",length=0.798}}
+L["maybe"]={{path="chatsounds/autoadd/misc/maybe.ogg",length=0.884}}
 L["me a"]={{path="chatsounds/autoadd/misc/me a.ogg",length=0.257}}
 L["mean"]={{path="chatsounds/autoadd/misc/mean.ogg",length=0.331}}
 L["means"]={{path="chatsounds/autoadd/misc/means.ogg",length=0.345}}
@@ -83,6 +87,7 @@ L["my fellow americans i am pleased to bombing"]={{path="chatsounds/autoadd/misc
 L["namomed"]={{path="chatsounds/autoadd/misc/namomed.ogg",length=0.700}}
 L["nein nein nein"]={{path="chatsounds/autoadd/misc/nein nein nein.ogg",length=3.109}}
 L["nightmare"]={{path="chatsounds/autoadd/misc/nightmare.ogg",length=1.201}}
+L["no i have not"]={{path="chatsounds/autoadd/misc/no i have not.ogg",length=1.072}}
 L["no one"]={{path="chatsounds/autoadd/misc/no one.ogg",length=0.366}}
 L["not in to the"]={{path="chatsounds/autoadd/misc/not in to the.ogg",length=0.615}}
 L["not in to the pit"]={{path="chatsounds/autoadd/misc/not in to the pit.ogg",length=1.137}}
@@ -122,8 +127,10 @@ L["this kitchen saw a chicken by gods will"]={{path="chatsounds/autoadd/misc/thi
 L["this was a qdance event"]={{path="chatsounds/autoadd/misc/this was a qdance event.ogg",length=3.026}}
 L["thud"]={{path="chatsounds/autoadd/misc/thud.ogg",length=12.775}}
 L["too bad so sad"]={{path="chatsounds/autoadd/misc/too bad so sad.ogg",length=3.221}}
+L["uh no i do not"]={{path="chatsounds/autoadd/misc/uh no i do not.ogg",length=1.360}}
 L["unroll"]={{path="chatsounds/autoadd/misc/unroll.ogg",length=0.673}}
 L["victory"]={{path="chatsounds/autoadd/misc/victory.ogg",length=15.911}}
+L["when will you wear wigs"]={{path="chatsounds/autoadd/misc/when will you wear wigs.ogg",length=2.145}}
 L["whip"]={{path="chatsounds/autoadd/misc/whip.ogg",length=1.083}}
 L["white noise"]={{path="chatsounds/autoadd/misc/white noise.ogg",length=1.000}}
 L["why"]={{path="chatsounds/autoadd/misc/why.ogg",length=0.254}}
@@ -132,6 +139,7 @@ L["whyyyyyyyyyyyyy"]={{path="chatsounds/autoadd/misc/whyyyyyyyyyyyyy.ogg",length
 L["wie reis nur mit weizen"]={{path="chatsounds/autoadd/misc/wie reis nur mit weizen.ogg",length=3.111}}
 L["will"]={{path="chatsounds/autoadd/misc/will.ogg",length=0.289}}
 L["will it blend"]={{path="chatsounds/autoadd/misc/will it blend.ogg",length=1.079}}
+L["will you wear wigs"]={{path="chatsounds/autoadd/misc/will you wear wigs.ogg",length=1.260}}
 L["winamp winamp"]={{path="chatsounds/autoadd/misc/winamp winamp.ogg",length=1.820}}
 L["wlm"]={{path="chatsounds/autoadd/misc/wlm.ogg",length=0.646}}
 L["wowwow"]={{path="chatsounds/autoadd/misc/wowwow.ogg",length=1.765}}
