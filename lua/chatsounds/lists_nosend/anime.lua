@@ -5,6 +5,7 @@ L["ah i wish i were a birdu"]={{path="chatsounds/autoadd/anime/ah i wish i were 
 L["america ya"]={{path="chatsounds/autoadd/anime/america ya.ogg",length=1.387}}
 L["aston machan"]={{path="chatsounds/autoadd/anime/aston machan.ogg",length=1.790}}
 L["awebo"]={{path="chatsounds/autoadd/anime/awebo.ogg",length=0.576}}
+L["baka"]={{path="chatsounds/autoadd/anime/baka.ogg",length=0.590}}
 L["burunyaa"]={{path="chatsounds/autoadd/anime/burunyaa.ogg",length=1.190}}
 L["cawfee"]={{path="chatsounds/autoadd/anime/cawfee/1.ogg",length=0.650},{path="chatsounds/autoadd/anime/cawfee/2.ogg",length=0.869}}
 L["comment"]={{path="chatsounds/autoadd/anime/comment.ogg",length=0.604}}
