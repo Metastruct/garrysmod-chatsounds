@@ -7,6 +7,7 @@ L["aston machan"]={{path="chatsounds/autoadd/anime/aston machan.ogg",length=1.79
 L["awebo"]={{path="chatsounds/autoadd/anime/awebo.ogg",length=0.576}}
 L["baka"]={{path="chatsounds/autoadd/anime/baka.ogg",length=0.590}}
 L["burunyaa"]={{path="chatsounds/autoadd/anime/burunyaa.ogg",length=1.190}}
+L["catto"]={{path="chatsounds/autoadd/anime/catto.ogg",length=0.530}}
 L["cawfee"]={{path="chatsounds/autoadd/anime/cawfee/1.ogg",length=0.650},{path="chatsounds/autoadd/anime/cawfee/2.ogg",length=0.869}}
 L["comment"]={{path="chatsounds/autoadd/anime/comment.ogg",length=0.604}}
 L["dabu dabu"]={{path="chatsounds/autoadd/anime/dabu dabu.ogg",length=1.003}}
@@ -27,6 +28,7 @@ L["hello everynyan"]={{path="chatsounds/autoadd/anime/hello everynyan.ogg",lengt
 L["hello mister"]={{path="chatsounds/autoadd/anime/hello mister.ogg",length=1.092}}
 L["hm"]={{path="chatsounds/autoadd/anime/hm.ogg",length=0.351}}
 L["how are you fine thank you"]={{path="chatsounds/autoadd/anime/how are you fine thank you.ogg",length=2.579}}
+L["i am"]={{path="chatsounds/autoadd/anime/i am.ogg",length=0.630}}
 L["i am catto"]={{path="chatsounds/autoadd/anime/i am catto.ogg",length=1.371}}
 L["i love you"]={{path="chatsounds/autoadd/anime/i love you.ogg",length=0.876}}
 L["i not speak english"]={{path="chatsounds/autoadd/anime/i not speak english.ogg",length=2.826}}
