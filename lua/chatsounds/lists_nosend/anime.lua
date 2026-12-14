@@ -42,9 +42,11 @@ L["let me in"]={{path="chatsounds/autoadd/anime/let me in.ogg",length=0.627}}
 L["let me in i live here now"]={{path="chatsounds/autoadd/anime/let me in i live here now.ogg",length=1.718}}
 L["ligma balls"]={{path="chatsounds/autoadd/anime/ligma balls.ogg",length=1.647}}
 L["mambo"]={{path="chatsounds/autoadd/anime/mambo/1.ogg",length=0.662},{path="chatsounds/autoadd/anime/mambo/2.ogg",length=0.821},{path="chatsounds/autoadd/anime/mambo/3.ogg",length=0.701},{path="chatsounds/autoadd/anime/mambo/4.ogg",length=0.692}}
+L["mikudayo"]={{path="chatsounds/autoadd/anime/mikudayo.ogg",length=1.980}}
 L["mogu"]={{path="chatsounds/autoadd/anime/mogu/1.ogg",length=0.388},{path="chatsounds/autoadd/anime/mogu/10.ogg",length=0.653},{path="chatsounds/autoadd/anime/mogu/2.ogg",length=0.498},{path="chatsounds/autoadd/anime/mogu/3.ogg",length=0.492},{path="chatsounds/autoadd/anime/mogu/4.ogg",length=0.767},{path="chatsounds/autoadd/anime/mogu/5.ogg",length=0.631},{path="chatsounds/autoadd/anime/mogu/6.ogg",length=0.384},{path="chatsounds/autoadd/anime/mogu/7.ogg",length=0.472},{path="chatsounds/autoadd/anime/mogu/8.ogg",length=0.519},{path="chatsounds/autoadd/anime/mogu/9.ogg",length=0.473}}
 L["mogu mogu okayu"]={{path="chatsounds/autoadd/anime/mogu mogu okayu/1.ogg",length=5.762},{path="chatsounds/autoadd/anime/mogu mogu okayu/2.ogg",length=4.953},{path="chatsounds/autoadd/anime/mogu mogu okayu/3.ogg",length=4.953}}
 L["mota"]={{path="chatsounds/autoadd/anime/mota.ogg",length=0.570}}
+L["neruphone"]={{path="chatsounds/autoadd/anime/neruphone.ogg",length=1.362}}
 L["nice cock"]={{path="chatsounds/autoadd/anime/nice cock.ogg",length=1.315}}
 L["not tomorrow"]={{path="chatsounds/autoadd/anime/not tomorrow.ogg",length=1.230}}
 L["nya"]={{path="chatsounds/autoadd/anime/nya.ogg",length=1.076}}
@@ -64,6 +66,7 @@ L["sata andagi"]={{path="chatsounds/autoadd/anime/sata andagi.ogg",length=2.508}
 L["shikanokonokonoko koshitantan"]={{path="chatsounds/autoadd/anime/shikanokonokonoko koshitantan.ogg",length=2.721}}
 L["show it to me"]={{path="chatsounds/autoadd/anime/show it to me.ogg",length=0.756}}
 L["take it out"]={{path="chatsounds/autoadd/anime/take it out.ogg",length=0.512}}
+L["teto"]={{path="chatsounds/autoadd/anime/teto.ogg",length=1.025}}
 L["the glue"]={{path="chatsounds/autoadd/anime/the glue.ogg",length=1.275}}
 L["todaaay"]={{path="chatsounds/autoadd/anime/todaaay/1.ogg",length=1.208},{path="chatsounds/autoadd/anime/todaaay/2.ogg",length=1.239}}
 L["today"]={{path="chatsounds/autoadd/anime/today.ogg",length=0.690}}
