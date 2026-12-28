@@ -10,10 +10,12 @@ L["bring me the sickness terror bred"]={{path="chatsounds/autoadd/poems/bring me
 L["bring me thunder lighting true"]={{path="chatsounds/autoadd/poems/bring me thunder lighting true.ogg",length=2.808}}
 L["bring the end of anticipation"]={{path="chatsounds/autoadd/poems/bring the end of anticipation.ogg",length=9.382}}
 L["cool bug facts"]={{path="chatsounds/autoadd/poems/cool bug facts.ogg",length=2.017}}
+L["fallout new vegas"]={{path="chatsounds/autoadd/poems/fallout new vegas.ogg",length=2.417}}
 L["flourishing"]={{path="chatsounds/autoadd/poems/flourishing.ogg",length=0.780}}
 L["focused"]={{path="chatsounds/autoadd/poems/focused.ogg",length=0.759}}
 L["happy"]={{path="chatsounds/autoadd/poems/happy.ogg",length=0.494}}
 L["hey gemini"]={{path="chatsounds/autoadd/poems/hey gemini.ogg",length=0.744}}
+L["hope this interaction does not lead to any fallout between us"]={{path="chatsounds/autoadd/poems/hope this interaction does not lead to any fallout between us.ogg",length=3.951}}
 L["how do i get rid off ants"]={{path="chatsounds/autoadd/poems/how do i get rid off ants.ogg",length=1.544}}
 L["in my lane"]={{path="chatsounds/autoadd/poems/in my lane.ogg",length=0.870}}
 L["keep that piece of information to yourself"]={{path="chatsounds/autoadd/poems/keep that piece of information to yourself.ogg",length=2.998}}
