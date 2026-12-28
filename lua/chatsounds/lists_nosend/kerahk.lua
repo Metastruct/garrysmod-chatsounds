@@ -4,7 +4,7 @@ L["because i am better"]={{path="chatsounds/autoadd/kerahk/because i am better.o
 L["better"]={{path="chatsounds/autoadd/kerahk/better.ogg",length=0.607}}
 L["dalek laser"]={{path="chatsounds/autoadd/kerahk/dalek laser/2.ogg",length=1.994},{path="chatsounds/autoadd/kerahk/dalek laser/dalek laser.ogg",length=2.021}}
 L["everything"]={{path="chatsounds/autoadd/kerahk/everything.ogg",length=0.651}}
-L["explain"]={{path="chatsounds/autoadd/kerahk/explain.ogg",length=4.500}}
+L["explain explain explain"]={{path="chatsounds/autoadd/kerahk/explain explain explain.ogg",length=4.500}}
 L["exterminate"]={{path="chatsounds/autoadd/kerahk/exterminate/1.ogg",length=2.215},{path="chatsounds/autoadd/kerahk/exterminate/2.ogg",length=1.828},{path="chatsounds/autoadd/kerahk/exterminate/3.ogg",length=2.049},{path="chatsounds/autoadd/kerahk/exterminate/4.ogg",length=1.717}}
 L["i am"]={{path="chatsounds/autoadd/kerahk/i am.ogg",length=1.002}}
 L["i kinda figured that"]={{path="chatsounds/autoadd/kerahk/i kinda figured that.ogg",length=1.025}}

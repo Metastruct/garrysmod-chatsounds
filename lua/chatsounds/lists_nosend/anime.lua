@@ -5,7 +5,9 @@ L["ah i wish i were a birdu"]={{path="chatsounds/autoadd/anime/ah i wish i were 
 L["america ya"]={{path="chatsounds/autoadd/anime/america ya.ogg",length=1.387}}
 L["aston machan"]={{path="chatsounds/autoadd/anime/aston machan.ogg",length=1.790}}
 L["awebo"]={{path="chatsounds/autoadd/anime/awebo.ogg",length=0.576}}
+L["baka"]={{path="chatsounds/autoadd/anime/baka.ogg",length=0.590}}
 L["burunyaa"]={{path="chatsounds/autoadd/anime/burunyaa.ogg",length=1.190}}
+L["catto"]={{path="chatsounds/autoadd/anime/catto.ogg",length=0.530}}
 L["cawfee"]={{path="chatsounds/autoadd/anime/cawfee/1.ogg",length=0.650},{path="chatsounds/autoadd/anime/cawfee/2.ogg",length=0.869}}
 L["comment"]={{path="chatsounds/autoadd/anime/comment.ogg",length=0.604}}
 L["dabu dabu"]={{path="chatsounds/autoadd/anime/dabu dabu.ogg",length=1.003}}
@@ -26,6 +28,7 @@ L["hello everynyan"]={{path="chatsounds/autoadd/anime/hello everynyan.ogg",lengt
 L["hello mister"]={{path="chatsounds/autoadd/anime/hello mister.ogg",length=1.092}}
 L["hm"]={{path="chatsounds/autoadd/anime/hm.ogg",length=0.351}}
 L["how are you fine thank you"]={{path="chatsounds/autoadd/anime/how are you fine thank you.ogg",length=2.579}}
+L["i am"]={{path="chatsounds/autoadd/anime/i am.ogg",length=0.630}}
 L["i am catto"]={{path="chatsounds/autoadd/anime/i am catto.ogg",length=1.371}}
 L["i love you"]={{path="chatsounds/autoadd/anime/i love you.ogg",length=0.876}}
 L["i not speak english"]={{path="chatsounds/autoadd/anime/i not speak english.ogg",length=2.826}}
@@ -39,9 +42,11 @@ L["let me in"]={{path="chatsounds/autoadd/anime/let me in.ogg",length=0.627}}
 L["let me in i live here now"]={{path="chatsounds/autoadd/anime/let me in i live here now.ogg",length=1.718}}
 L["ligma balls"]={{path="chatsounds/autoadd/anime/ligma balls.ogg",length=1.647}}
 L["mambo"]={{path="chatsounds/autoadd/anime/mambo/1.ogg",length=0.662},{path="chatsounds/autoadd/anime/mambo/2.ogg",length=0.821},{path="chatsounds/autoadd/anime/mambo/3.ogg",length=0.701},{path="chatsounds/autoadd/anime/mambo/4.ogg",length=0.692}}
+L["mikudayo"]={{path="chatsounds/autoadd/anime/mikudayo.ogg",length=1.980}}
 L["mogu"]={{path="chatsounds/autoadd/anime/mogu/1.ogg",length=0.388},{path="chatsounds/autoadd/anime/mogu/10.ogg",length=0.653},{path="chatsounds/autoadd/anime/mogu/2.ogg",length=0.498},{path="chatsounds/autoadd/anime/mogu/3.ogg",length=0.492},{path="chatsounds/autoadd/anime/mogu/4.ogg",length=0.767},{path="chatsounds/autoadd/anime/mogu/5.ogg",length=0.631},{path="chatsounds/autoadd/anime/mogu/6.ogg",length=0.384},{path="chatsounds/autoadd/anime/mogu/7.ogg",length=0.472},{path="chatsounds/autoadd/anime/mogu/8.ogg",length=0.519},{path="chatsounds/autoadd/anime/mogu/9.ogg",length=0.473}}
 L["mogu mogu okayu"]={{path="chatsounds/autoadd/anime/mogu mogu okayu/1.ogg",length=5.762},{path="chatsounds/autoadd/anime/mogu mogu okayu/2.ogg",length=4.953},{path="chatsounds/autoadd/anime/mogu mogu okayu/3.ogg",length=4.953}}
 L["mota"]={{path="chatsounds/autoadd/anime/mota.ogg",length=0.570}}
+L["neruphone"]={{path="chatsounds/autoadd/anime/neruphone.ogg",length=1.362}}
 L["nice cock"]={{path="chatsounds/autoadd/anime/nice cock.ogg",length=1.315}}
 L["not tomorrow"]={{path="chatsounds/autoadd/anime/not tomorrow.ogg",length=1.230}}
 L["nya"]={{path="chatsounds/autoadd/anime/nya.ogg",length=1.076}}
@@ -61,6 +66,7 @@ L["sata andagi"]={{path="chatsounds/autoadd/anime/sata andagi.ogg",length=2.508}
 L["shikanokonokonoko koshitantan"]={{path="chatsounds/autoadd/anime/shikanokonokonoko koshitantan.ogg",length=2.721}}
 L["show it to me"]={{path="chatsounds/autoadd/anime/show it to me.ogg",length=0.756}}
 L["take it out"]={{path="chatsounds/autoadd/anime/take it out.ogg",length=0.512}}
+L["teto"]={{path="chatsounds/autoadd/anime/teto.ogg",length=1.025}}
 L["the glue"]={{path="chatsounds/autoadd/anime/the glue.ogg",length=1.275}}
 L["todaaay"]={{path="chatsounds/autoadd/anime/todaaay/1.ogg",length=1.208},{path="chatsounds/autoadd/anime/todaaay/2.ogg",length=1.239}}
 L["today"]={{path="chatsounds/autoadd/anime/today.ogg",length=0.690}}
